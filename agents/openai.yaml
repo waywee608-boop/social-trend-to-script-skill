@@ -1,0 +1,4 @@
+interface:
+  display_name: "Social Trend To Script"
+  short_description: "Turn public trends into shortlist, script drafts, and asset plans"
+  default_prompt: "Convert current public trends into a ranked shortlist, background brief, script draft, and asset list for social media publishing."
